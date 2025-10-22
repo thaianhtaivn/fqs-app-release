@@ -1,0 +1,41 @@
+# Release artifacts (keep only final releases)
+*.tmp
+*.log
+*.cache
+
+# OS-specific files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary build files
+build/
+dist/
+temp/
+tmp/
+
+# Compressed files (during preparation)
+*.zip.tmp
+*.tar.tmp
+*.gz.tmp
+
+# Checksums and signatures (regenerated)
+*.sha256.tmp
+*.md5.tmp
+*.sig.tmp
+
+# Keep actual release files
+!releases/
+
